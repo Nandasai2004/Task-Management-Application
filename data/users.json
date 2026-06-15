@@ -1,0 +1,30 @@
+[
+  {
+    "id": "mqepxxcmywrpy",
+    "createdAt": "2026-06-15T04:34:10.582Z",
+    "updatedAt": "2026-06-15T04:34:10.582Z",
+    "username": "tester_1781498050476",
+    "password": "$2a$10$MIxynzequ1YqwT2zDq4vvOYzJ.8IKfKzKffF3E0UM7WwNB78TxeL6"
+  },
+  {
+    "id": "mqeq0ncl2oazb",
+    "createdAt": "2026-06-15T04:36:17.589Z",
+    "updatedAt": "2026-06-15T04:36:17.589Z",
+    "username": "tester_alice",
+    "password": "$2a$10$lJNORjfGZjxESsg.pECMa.XXaGttdLWwTCDoV/1Hbo0w5b2NlIhWy"
+  },
+  {
+    "id": "mqeswrn4wq6zm",
+    "createdAt": "2026-06-15T05:57:15.376Z",
+    "updatedAt": "2026-06-15T05:57:15.376Z",
+    "username": "gorlamandalanandasai@gmail.com",
+    "password": "$2a$10$4pnv0Mej/S/.00zqvOZ0YuiV.lmfS3A7uh677SX8exP3DdShb9xVO"
+  },
+  {
+    "id": "mqeu3gr8zxcqf",
+    "createdAt": "2026-06-15T06:30:27.477Z",
+    "updatedAt": "2026-06-15T06:30:27.477Z",
+    "username": "gorlamandhla@gmail.com",
+    "password": "$2a$10$HRsogykQhEQoqXEqfttrEu744FT.h0KIy2EcEQ4Z57O77nL3bR6ka"
+  }
+]
